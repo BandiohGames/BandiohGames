@@ -1,4 +1,4 @@
-## Hola, soy Esteban Flores 🦝
+## Hola, soy Esteban Flores
 
 Desarrollador de videojuegos y software en Santiago de Chile. Hago juegos como **bandioh games**, aplicaciones web de
 punta a punta y pixel art. Analista Programador titulado de INACAP.
