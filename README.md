@@ -1,29 +1,30 @@
 ## Hola, soy Esteban Flores Pizarro
 
-Desarrollador de videojuegos y software en Santiago de Chile. Hago juegos como **bandioh games**, aplicaciones web de
-punta a punta y pixel art. Analista Programador titulado de INACAP.
+Analista Programador titulado de INACAP, en Santiago de Chile. Creo aplicaciones web con IA, y
+juegos y pixel art como **bandioh games**. Busco trabajo remoto y puedo empezar de inmediato.
 
-**Portafolio:** [bandiohgames.github.io](https://bandiohgames.github.io) · **Juegos:** [bandioh.itch.io](https://bandioh.itch.io) ·
-**LinkedIn:** [esteban-flores-pizarro](https://linkedin.com/in/esteban-flores-pizarro) · **Correo:** esteban.flores.dio@gmail.com
+**Portafolio:** [bandiohgames.github.io](https://bandiohgames.github.io) · **LinkedIn:** [esteban-flores-pizarro](https://linkedin.com/in/esteban-flores-pizarro) ·
+**Juegos:** [bandioh-games.itch.io](https://bandioh-games.itch.io) · **Correo:** esteban.flores.dio@gmail.com
 
 ### Proyectos
 
 | | Qué es | Con qué |
 |---|---|---|
-| **[REZAGO](https://bandioh.itch.io/rezago)** | Juego de deducción con cartas perdidas. Publicado en 8 idiomas para Windows y Mac. · [caso](https://bandiohgames.github.io/rezago.html) | Godot 4 · GDScript · Python |
-| **[FitTracker](https://fittracker-9y5d.onrender.com)** | App web de entrenamiento y nutrición, migrada de Apps Script a un stack estándar y rediseñada. · [caso](https://bandiohgames.github.io/fittracker.html) · [código del núcleo](https://github.com/BandiohGames/fittracker-nucleo) | React · TypeScript · Node · PostgreSQL |
-| **Floor, Sir?** | Simulador 3D de ascensorista en 1928, con historia ramificada y 264 pruebas automatizadas. En desarrollo. · [caso](https://bandiohgames.github.io/floor.html) | Godot 4.6 |
-| **Minutas de HubLab** | Módulo de minutas de reuniones (~13.000 líneas) hecho en mi práctica, donde además lideré el equipo de Data Control. · [caso](https://bandiohgames.github.io/hublab.html) | Apps Script · JavaScript · Bootstrap |
-| **[Este portafolio](https://github.com/BandiohGames/BandiohGames.github.io)** | Sitio bilingüe sin frameworks; la escena del sobre la dibuja el motor de REZAGO. | HTML · CSS · JavaScript |
+| **[Quila Surf Club](https://quila-surf.onrender.com)** | Demo de arriendo de tablas y escuela de surf. PostgreSQL impide que una tabla se arriende dos veces: de 20 pedidos simultáneos entra uno. 56 pruebas. · [código](https://github.com/BandiohGames/marea-negra) · [cómo lo hice](https://bandiohgames.github.io/quila) | React · TypeScript · Node · PostgreSQL |
+| **[FitTracker](https://fittracker-9y5d.onrender.com)** | App de entrenamiento y nutrición que migré desde una planilla de Google. Guardar una serie bajó de 0,84 a 0,18 s. 40 pruebas. · [código del núcleo](https://github.com/BandiohGames/fittracker-nucleo) · [cómo lo hice](https://bandiohgames.github.io/fittracker) | React · TypeScript · Node · PostgreSQL |
+| **Minutas de HubLab** | El módulo de reuniones de mi práctica, para unas 15 células y cerca de 40 practicantes. Gran parte del código la escribió la IA, casi todo Gemini. Es de HubLab y no es público. · [cómo lo hice](https://bandiohgames.github.io/hublab) | Apps Script · JavaScript · Bootstrap |
+| **[REZAGO](https://bandioh-games.itch.io/rezago)** | Juego de deducción sobre cartas perdidas, publicado gratis en 8 idiomas para Windows y Mac. · [código](https://github.com/BandiohGames/rezago-codigo) · [cómo lo hice](https://bandiohgames.github.io/rezago) | Godot 4 · GDScript · Python |
+| **[Your Floor, Sir?](https://bandioh-games.itch.io/yourfloorsir)** | Manejas a mano el ascensor de un hotel de 1928. En desarrollo, con más de 170 pruebas automatizadas. · [cómo lo hago](https://bandiohgames.github.io/floor) | Godot 4.6 · GDScript · Blender |
 
 ### Cómo trabajo
 
-Ciclos cortos: construir, ponerlo en manos de alguien, mirar dónde se traba y corregir. Separo la lógica de la
-interfaz para poder probarla, mido antes de optimizar y uso IA como herramienta de programación, con revisión y
-pruebas propias.
+La IA escribe el código, hoy con Claude Code. Yo decido qué se hace, lo pruebo hasta encontrarle los errores y lo mando a rehacer
+cuando no funciona. Separo las reglas de las pantallas para poder probarlas solas.
 
 ---
 
-**English:** game and software developer from Santiago, Chile. I make games as *bandioh games*, end-to-end web apps
-and pixel art. See the [portfolio](https://bandiohgames.github.io) (Spanish and English) or the
-[FitTracker core](https://github.com/BandiohGames/fittracker-nucleo), a tested piece of a full-stack app.
+**English:** programmer analyst in Santiago, Chile, looking for remote work and available right away. I build web apps with React,
+Node.js and PostgreSQL, and make games in Godot as *bandioh games*. AI writes the code, today with Claude Code;
+I decide what gets made, test it until I find what's wrong and send it back when it doesn't work. See the
+[portfolio](https://bandiohgames.github.io) (Spanish and English) or the code of
+[Quila Surf Club](https://github.com/BandiohGames/marea-negra), a booking demo where the database prevents double rentals.
